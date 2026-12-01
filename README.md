@@ -7,7 +7,7 @@
 - `player-kernels.json`：应用拉取的内核目录。
 - `ijk-0.0.17.hgtvk`：IJKPlayer，Android 4.4+。
 - `media3-1.4.1.hgtvk`：AndroidX Media3，Android 5.0+。
-- `mpv-0.4.1.hgtvk`：libmpv，Android 8.0+。
+- `mpv-0.4.2.hgtvk`：libmpv，Android 8.0+。
 - `SHA256SUMS`：内核包校验和。
 
 ## 应用内地址
