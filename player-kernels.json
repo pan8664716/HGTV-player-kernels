@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "kernels": [
+    {
+      "id": "ijk",
+      "name": "IJKPlayer",
+      "versionName": "0.0.16",
+      "versionCode": 16,
+      "apiVersion": 1,
+      "minSdk": 19,
+      "abis": [
+        "armeabi-v7a",
+        "arm64-v8a"
+      ],
+      "entryClass": "com.hgtv.kernel.ijk.IjkKernelFactory",
+      "vendor": "blankyn / Bilibili ijkplayer",
+      "capabilities": [
+        "mp4",
+        "hls",
+        "hevc",
+        "speed",
+        "surface",
+        "audio_focus"
+      ],
+      "sizeBytes": 5440215,
+      "sha256": "c91bd9f15f3ca3a7396e3b527a7fe7d186e72035cfe0d88e5e87866316c4980d",
+      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/ijk-0.0.16.hgtvk",
+      "description": "IJKPlayer 软硬解内核"
+    },
+    {
+      "id": "media3",
+      "name": "Media3",
+      "versionName": "1.4.1",
+      "versionCode": 10401,
+      "apiVersion": 1,
+      "minSdk": 21,
+      "abis": [
+        "armeabi-v7a",
+        "arm64-v8a"
+      ],
+      "entryClass": "com.hgtv.kernel.media3.Media3KernelFactory",
+      "vendor": "AndroidX Media3",
+      "capabilities": [
+        "mp4",
+        "hls",
+        "dash",
+        "hevc",
+        "av1",
+        "hdr",
+        "subtitle",
+        "speed",
+        "live",
+        "drm",
+        "surface",
+        "texture",
+        "audio_focus"
+      ],
+      "sizeBytes": 2775574,
+      "sha256": "f3b5a7d538001ac888dea0c5d33efdca8dcaa144787b136ac9dfdc7986ca8b24",
+      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/media3-1.4.1.hgtvk",
+      "description": "AndroidX Media3 内核"
+    },
+    {
+      "id": "mpv",
+      "name": "MPV",
+      "versionName": "0.4.1",
+      "versionCode": 401,
+      "apiVersion": 1,
+      "minSdk": 26,
+      "abis": [
+        "armeabi-v7a",
+        "arm64-v8a"
+      ],
+      "entryClass": "com.hgtv.kernel.mpv.MpvKernelFactory",
+      "vendor": "mpv-android / jdtech",
+      "capabilities": [
+        "mp4",
+        "hls",
+        "hevc",
+        "av1",
+        "hdr",
+        "subtitle",
+        "speed",
+        "live",
+        "surface",
+        "audio_focus"
+      ],
+      "sizeBytes": 20969119,
+      "sha256": "0de8aad2654e8119d62ade6dffefe03dda62820f87720c864878a0e97eaecce8",
+      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/mpv-0.4.1.hgtvk",
+      "description": "libmpv 内核（Android 8.0+）"
+    }
+  ]
+}
