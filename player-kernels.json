@@ -5,8 +5,8 @@
     {
       "id": "ijk",
       "name": "IJKPlayer",
-      "versionName": "0.0.16",
-      "versionCode": 16,
+      "versionName": "0.0.17",
+      "versionCode": 17,
       "apiVersion": 1,
       "minSdk": 19,
       "abis": [
@@ -23,9 +23,9 @@
         "surface",
         "audio_focus"
       ],
-      "sizeBytes": 5440215,
-      "sha256": "c91bd9f15f3ca3a7396e3b527a7fe7d186e72035cfe0d88e5e87866316c4980d",
-      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/ijk-0.0.16.hgtvk",
+      "sizeBytes": 5440268,
+      "sha256": "fe2b5fcdd1419afcfb94e54f60a3e03e0ede52de93fbc68bbcff43bdedd144ab",
+      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/ijk-0.0.17.hgtvk",
       "description": "IJKPlayer 软硬解内核"
     },
     {
@@ -57,7 +57,7 @@
         "audio_focus"
       ],
       "sizeBytes": 2775574,
-      "sha256": "f3b5a7d538001ac888dea0c5d33efdca8dcaa144787b136ac9dfdc7986ca8b24",
+      "sha256": "011fbcebf8f0bf520b90238f25276b70cf21a92ca374a9766812559b976f4ea9",
       "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/media3-1.4.1.hgtvk",
       "description": "AndroidX Media3 内核"
     },
@@ -86,8 +86,8 @@
         "surface",
         "audio_focus"
       ],
-      "sizeBytes": 20969119,
-      "sha256": "0de8aad2654e8119d62ade6dffefe03dda62820f87720c864878a0e97eaecce8",
+      "sizeBytes": 20969234,
+      "sha256": "50ef169673ad353d58353939bfac089ca2585cb1eebe904a66ccf0422bc1af02",
       "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/mpv-0.4.1.hgtvk",
       "description": "libmpv 内核（Android 8.0+）"
     }
