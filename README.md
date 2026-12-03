@@ -13,7 +13,7 @@
 ## 应用内地址
 
 ```text
-https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/player-kernels.json
+https://gh-proxy.org/https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/player-kernels.json
 ```
 
 应用设置「播放内核」会列出可下载项；下载后先校验 SHA-256 与大小，再安装到应用私有目录。

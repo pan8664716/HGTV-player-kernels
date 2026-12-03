@@ -25,7 +25,7 @@
       ],
       "sizeBytes": 5440268,
       "sha256": "c159bf70d63a6878a4fbdb6c3efc105bb6ca4eeef657ceac797046eff936f727",
-      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/ijk-0.0.17.hgtvk",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/ijk-0.0.17.hgtvk",
       "description": "IJKPlayer 软硬解内核"
     },
     {
@@ -58,7 +58,7 @@
       ],
       "sizeBytes": 2775574,
       "sha256": "163cfe76280decae82647e71aa1224aa14a472fdf71955054f4aa3f4003dd57b",
-      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/media3-1.4.1.hgtvk",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/media3-1.4.1.hgtvk",
       "description": "AndroidX Media3 内核"
     },
     {
@@ -88,7 +88,7 @@
       ],
       "sizeBytes": 20969235,
       "sha256": "87e26c93ecb531d6cbb3f528aeb8e187d3c8c25cd665bd6a763414c8754e41ce",
-      "url": "https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/mpv-0.4.2.hgtvk",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/pan8664716/HGTV-player-kernels/main/mpv-0.4.2.hgtvk",
       "description": "libmpv 内核（Android 8.0+）"
     }
   ]
